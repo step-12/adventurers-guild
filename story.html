@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advent of Code 2019 - Epic Chronicle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mystery+Quest&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --scroll-duration: 90s; /* Configurable scroll speed */
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+        color: #f0e6d2;
+        font-family: 'Mystery Quest', cursive;
+        overflow: hidden;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 10;
+        background: rgba(15, 12, 41, 0.95);
+        padding: 2rem;
+        text-align: center;
+        border-bottom: 3px solid #c9aa71;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+      }
+
+      h1 {
+        font-size: 3rem;
+        color: #c9aa71;
+        text-shadow: 0 0 20px rgba(201, 170, 113, 0.5),
+          0 0 40px rgba(201, 170, 113, 0.3);
+        margin-bottom: 0.5rem;
+      }
+
+      .subtitle {
+        font-size: 1.2rem;
+        color: #8b7355;
+        font-style: italic;
+      }
+
+      .story-container {
+        position: relative;
+        margin-top: 180px;
+        height: calc(100vh - 180px);
+        overflow: hidden;
+        padding: 2rem 10%;
+        cursor: pointer;
+      }
+
+      .story-content {
+        font-size: 1.3rem;
+        line-height: 2;
+        white-space: pre-wrap;
+        animation: scrollUp var(--scroll-duration) linear infinite;
+        text-align: justify;
+        color: #f0e6d2;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+      }
+
+      .story-content.paused {
+        animation-play-state: paused;
+      }
+
+      @keyframes scrollUp {
+        0% {
+          transform: translateY(100vh);
+          opacity: 0;
+        }
+        5% {
+          opacity: 1;
+        }
+        95% {
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(-100%);
+          opacity: 0;
+        }
+      }
+
+      /* Fade gradient at top and bottom */
+      .story-container::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 150px;
+        background: linear-gradient(
+          to bottom,
+          rgba(15, 12, 41, 1) 0%,
+          rgba(15, 12, 41, 0) 100%
+        );
+        z-index: 5;
+        pointer-events: none;
+      }
+
+      .story-container::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 150px;
+        background: linear-gradient(
+          to top,
+          rgba(15, 12, 41, 1) 0%,
+          rgba(15, 12, 41, 0) 100%
+        );
+        z-index: 5;
+        pointer-events: none;
+      }
+
+      /* Decorative elements */
+      .star {
+        position: fixed;
+        color: #c9aa71;
+        opacity: 0.6;
+        animation: twinkle 3s infinite;
+      }
+
+      @keyframes twinkle {
+        0%,
+        100% {
+          opacity: 0.3;
+        }
+        50% {
+          opacity: 0.8;
+        }
+      }
+
+      .nav-link {
+        position: fixed;
+        bottom: 2rem;
+        right: 2rem;
+        padding: 1rem 2rem;
+        background: rgba(201, 170, 113, 0.2);
+        border: 2px solid #c9aa71;
+        color: #c9aa71;
+        text-decoration: none;
+        border-radius: 8px;
+        font-size: 1.1rem;
+        transition: all 0.3s;
+        z-index: 20;
+      }
+
+      .nav-link:hover {
+        background: rgba(201, 170, 113, 0.4);
+        box-shadow: 0 0 20px rgba(201, 170, 113, 0.5);
+        transform: translateY(-2px);
+      }
+
+      /* Paragraph spacing for better readability */
+      .story-content p {
+        margin-bottom: 2rem;
+      }
+
+      .story-content strong,
+      .story-content b {
+        color: #d4af37;
+        text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Decorative stars -->
+    <div class="star" style="top: 10%; left: 5%; font-size: 1.5rem;">✦</div>
+    <div class="star" style="top: 20%; right: 8%; font-size: 2rem;">✧</div>
+    <div class="star" style="top: 50%; left: 10%; font-size: 1.2rem;">✦</div>
+    <div class="star" style="top: 70%; right: 15%; font-size: 1.8rem;">✧</div>
+    <div class="star" style="top: 85%; left: 20%; font-size: 1.3rem;">✦</div>
+
+    <header>
+      <h1>Advent of Code 2019</h1>
+      <p class="subtitle">Epic League Battle</p>
+    </header>
+
+    <div class="story-container" id="storyContainer">
+      <div class="story-content" id="storyContent"># The Great Advent Challenge of 2019
+
+As winter&#39;s frost descended upon the realm, brave adventurers gathered to face the ancient trials of the Advent Challenge. The land was divided among 0 powerful factions, each vying for supremacy in the gathering of celestial stars.
+
+The challenge continues, with each dawn bringing new puzzles and trials. The adventurers press onward, knowing that glory awaits those who persevere. As the month progresses, legends are being written, and heroes are being forged in the fires of algorithmic combat.
+
+Who will emerge victorious? Only time will tell...</div>
+    </div>
+
+    <a href="index.html" class="nav-link">View Leaderboard →</a>
+
+    <script>
+      const storyContainer = document.getElementById('storyContainer');
+      const storyContent = document.getElementById('storyContent');
+      let isPaused = false;
+
+      // Click to pause/resume
+      storyContainer.addEventListener('click', () => {
+        isPaused = !isPaused;
+        storyContent.classList.toggle('paused', isPaused);
+      });
+
+      // Restart animation when it completes
+      storyContent.addEventListener('animationiteration', () => {
+        console.log('Story cycle complete, restarting...');
+      });
+    </script>
+  </body>
+</html>
