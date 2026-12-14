@@ -154,6 +154,7 @@ h2 {
 /* Front face */
 .card-front {
   z-index: 2;
+  background: var(--card-bg, linear-gradient(135deg, #667eea 0%, #764ba2 100%));
 }
 
 /* Back face */
