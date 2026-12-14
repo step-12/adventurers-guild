@@ -479,6 +479,42 @@ h2 {
   transform: scale(1.2);
 }
 
+/* Custom badge tooltip: opens to the left, since the card clips overflow */
+.badge-icon {
+  position: relative;
+}
+
+.badge-icon[data-tooltip]::after {
+  content: attr(data-name) "\A" attr(data-tooltip);
+  white-space: pre-line;
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: max-content;
+  max-width: 190px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(20, 24, 45, 0.95);
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.5em;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: left;
+  text-shadow: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+  z-index: 10;
+}
+
+.badge-icon[data-tooltip]:hover::after,
+.badge-icon[data-tooltip]:focus::after {
+  opacity: 1;
+}
+
 /* Footer */
 footer {
   margin-top: 40px;
