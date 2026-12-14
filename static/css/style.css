@@ -154,7 +154,6 @@ h2 {
 /* Front face */
 .card-front {
   z-index: 2;
-  background: var(--card-bg, linear-gradient(135deg, #667eea 0%, #764ba2 100%));
 }
 
 /* Back face */
@@ -509,4 +508,148 @@ footer p {
   .story-text {
     font-size: 0.9em;
   }
+}
+
+/* Step-12 interns */
+.card-container[data-id="5891683"] .card-front { background: linear-gradient(160deg, #2980b9 0%, #6dd5fa 100%); } /* Rajesh Sen */
+.card-container[data-id="6033685"] .card-front { background: linear-gradient(45deg, #659999 0%, #f4791f 100%); } /* Divyansh Goyal */
+.card-container[data-id="6033687"] .card-front { background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%); } /* Yash Kumar Halder */
+.card-container[data-id="6033694"] .card-front { /* Yash Pandey */
+  background-color: #e74c3c;
+  background-image: linear-gradient(45deg, #c0392b 25%, transparent 25%), linear-gradient(-45deg, #c0392b 25%, transparent 25%);
+  background-size: 30px 30px;
+}
+.card-container[data-id="6033700"] .card-front { /* Amandeep Chand Ramola */
+  background:
+    repeating-linear-gradient(0deg, #3498db, #3498db 15px, #2980b9 15px, #2980b9 30px);
+}
+.card-container[data-id="6033743"] .card-front { background: linear-gradient(120deg, #348f50 0%, #56b4d3 100%); } /* Vikash Kumar */
+.card-container[data-id="6033714"] .card-front { background: linear-gradient(135deg, #1d976c 0%, #93f9b9 100%); } /* Rajesh Akurati */
+.card-container[data-id="6033738"] .card-front { background: linear-gradient(135deg, #ff7e5f 0%, #feb47b 100%); } /* Kalikiri Chaithanya Pavan Kumar */
+.card-container[data-id="6033704"] .card-front { /* Aditya Sharma */
+  background:
+    repeating-linear-gradient(45deg, #9b59b6, #9b59b6 10px, #8e44ad 10px, #8e44ad 20px);
+}
+.card-container[data-id="6033681"] .card-front { /* Yashodhar Chavan */
+  background-color: #1abc9c;
+  background-image: radial-gradient(circle, #16a085 20%, transparent 20%);
+  background-size: 28px 28px;
+}
+.card-container[data-id="6033735"] .card-front { background: linear-gradient(135deg, #614385 0%, #516395 100%); } /* Piyush Yadav */
+.card-container[data-id="6033699"] .card-front { background: linear-gradient(120deg, #c31432 0%, #240b36 100%); } /* Shradheya Gairola */
+.card-container[data-id="6033684"] .card-front { background: linear-gradient(45deg, #0575e6 0%, #021b79 100%); } /* Vaishnavi Kale */
+.card-container[data-id="6033739"] .card-front { /* Geethika Chandhaluru */
+  background-color: #f39c12;
+  background-image: linear-gradient(45deg, #e67e22 25%, transparent 25%), linear-gradient(-45deg, #e67e22 25%, transparent 25%);
+  background-size: 30px 30px;
+}
+.card-container[data-id="6033686"] .card-front { /* C Srinath */
+  background-color: #2ecc71;
+  background-image: radial-gradient(circle, #27ae60 20%, transparent 20%);
+  background-size: 30px 30px;
+}
+.card-container[data-id="6033698"] .card-front { background: linear-gradient(45deg, #8360c3 0%, #2ebf91 100%); } /* Kanchan Joshi */
+.card-container[data-id="6033720"] .card-front { background: linear-gradient(135deg, #da22ff 0%, #9733ee 100%); } /* Gummaraju Likhitha */
+.card-container[data-id="6033725"] .card-front { background: linear-gradient(45deg, #ee0979 0%, #ff6a00 100%); } /* Mohit Chaurasiya */
+.card-container[data-id="6033729"] .card-front { /* Bisai Hemanth */
+  background-color: #e84393;
+  background-image: linear-gradient(45deg, #fd79a8 25%, transparent 25%), linear-gradient(-45deg, #fd79a8 25%, transparent 25%);
+  background-size: 30px 30px;
+}
+.card-container[data-id="6033690"] .card-front { /* chikkala S N S S S Harshitha */
+  background:
+    repeating-linear-gradient(135deg, #6c5ce7, #6c5ce7 20px, #a29bfe 20px, #a29bfe 40px);
+}
+.card-container[data-id="6033661"] .card-front { background: linear-gradient(120deg, #1fa2ff 0%, #a6ffcb 100%); } /* Vijay raj yadav */
+.card-container[data-id="6033713"] .card-front { background: linear-gradient(120deg, #f12711 0%, #f5af19 100%); } /* Raviteja */
+.card-container[data-id="6033712"] .card-front { background: linear-gradient(120deg, #e96443 0%, #904e95 100%); } /* M Sai Sandeep */
+.card-container[data-id="6033707"] .card-front { /* Avinash Singh */
+  background-color: #00cec9;
+  background-image: linear-gradient(45deg, #0984e3 25%, transparent 25%), linear-gradient(-45deg, #0984e3 25%, transparent 25%);
+  background-size: 30px 30px;
+}
+.card-container[data-id="6033721"] .card-front { /* Diwakar Chauhan */
+  background:
+    repeating-linear-gradient(0deg, #fdcb6e, #fdcb6e 12px, #e17055 12px, #e17055 24px);
+}
+.card-container[data-id="6033697"] .card-front { background: linear-gradient(160deg, #ff9966 0%, #ff5e62 100%); } /* Sesharao Siddabattula */
+.card-container[data-id="6033706"] .card-front { background: linear-gradient(160deg, #76b852 0%, #8dc26f 100%); } /* Purra Bannu */
+.card-container[data-id="6033733"] .card-front { background: linear-gradient(160deg, #ff512f 0%, #dd2476 100%); } /* Taadi Greeshmanth */
+.card-container[data-id="6033734"] .card-front { /* Matcha Syamala */
+  background-color: #e74c3c;
+  background-image: linear-gradient(45deg, #c0392b 25%, transparent 25%), linear-gradient(-45deg, #c0392b 25%, transparent 25%);
+  background-size: 30px 30px;
+}
+.card-container[data-id="6033709"] .card-front { /* Diya Mariya Davis */
+  background-color: #3498db;
+  background-image: radial-gradient(circle, #2980b9 20%, transparent 20%);
+  background-size: 30px 30px;
+}
+.card-container[data-id="6033719"] .card-front { background: linear-gradient(160deg, #f953c6 0%, #b91d73 100%); } /* Akshay Kumar Gupta */
+.card-container[data-id="6033717"] .card-front { background: linear-gradient(135deg, #fc4a1a 0%, #f7b733 100%); } /* Shreya Kumbhar */
+.card-container[data-id="6033728"] .card-front { background: linear-gradient(160deg, #0f2027 0%, #2c5364 100%); } /* Kanumalaputi Venkata Harshitha */
+.card-container[data-id="6033718"] .card-front { /* Ch.Aditya */
+  background:
+    repeating-linear-gradient(90deg, #9b59b6, #9b59b6 15px, #8e44ad 15px, #8e44ad 30px);
+}
+.card-container[data-id="6033702"] .card-front { /* Anashwara K S */
+  background-color: #1abc9c;
+  background-image: radial-gradient(circle, #16a085 20%, transparent 20%);
+  background-size: 30px 30px;
+}
+.card-container[data-id="6033693"] .card-front { background: linear-gradient(45deg, #3a1c71 0%, #ffaf7b 100%); } /* Gourilakshmi P G */
+.card-container[data-id="6033710"] .card-front { background: linear-gradient(135deg, #ed4264 0%, #ffedbc 100%); } /* pankaj singh */
+.card-container[data-id="6033683"] .card-front { background: linear-gradient(120deg, #00b4db 0%, #0083b0 100%); } /* Meghna Mondal */
+.card-container[data-id="6033751"] .card-front { /* K.Sandhya */
+  background-color: #f39c12;
+  background-image: radial-gradient(circle, #e67e22 20%, transparent 20%);
+  background-size: 24px 24px;
+}
+.card-container[data-id="6033695"] .card-front { /* Ranjit Sharma */
+  background-color: #2ecc71;
+  background-image: linear-gradient(45deg, #27ae60 25%, transparent 25%), linear-gradient(-45deg, #27ae60 25%, transparent 25%);
+  background-size: 30px 30px;
+}
+.card-container[data-id="6033711"] .card-front { background: linear-gradient(135deg, #4568dc 0%, #b06ab3 100%); } /* Kavya */
+.card-container[data-id="6033730"] .card-front { /* Javvadi Roshan Kumar */
+  background:
+    repeating-linear-gradient(135deg, #e84393, #e84393 10px, #fd79a8 10px, #fd79a8 20px);
+}
+.card-container[data-id="6033744"] .card-front { /* Narala Vyshnavi */
+  background-color: #6c5ce7;
+  background-image: radial-gradient(circle, #a29bfe 20%, transparent 20%);
+  background-size: 24px 24px;
+}
+.card-container[data-id="6033726"] .card-front { /* Sai Sampath Vegi */
+  background-color: #00cec9;
+  background-image: linear-gradient(45deg, #0984e3 25%, transparent 25%), linear-gradient(-45deg, #0984e3 25%, transparent 25%);
+  background-size: 30px 30px;
+}
+.card-container[data-id="6033722"] .card-front { /* Deepak Das */
+  background:
+    repeating-linear-gradient(45deg, #fdcb6e, #fdcb6e 12px, #e17055 12px, #e17055 24px);
+}
+.card-container[data-id="6033701"] .card-front { /* Shamnad S */
+  background:
+    repeating-linear-gradient(90deg, #e74c3c, #e74c3c 10px, #c0392b 10px, #c0392b 20px);
+}
+.card-container[data-id="6033703"] .card-front { /* Kandala Uhasree */
+  background-color: #3498db;
+  background-image: radial-gradient(circle, #2980b9 20%, transparent 20%);
+  background-size: 28px 28px;
+}
+.card-container[data-id="6033689"] .card-front { /* Guru Bhamare */
+  background-color: #9b59b6;
+  background-image: radial-gradient(circle, #8e44ad 20%, transparent 20%);
+  background-size: 28px 28px;
+}
+.card-container[data-id="6033705"] .card-front { /* Mokshagna Tirumala */
+  background-color: #1abc9c;
+  background-image: linear-gradient(45deg, #16a085 25%, transparent 25%), linear-gradient(-45deg, #16a085 25%, transparent 25%);
+  background-size: 30px 30px;
+}
+.card-container[data-id="6033715"] .card-front { /* Mohd Anas Ali Hamza */
+  background-color: #f39c12;
+  background-image: linear-gradient(45deg, #e67e22 25%, transparent 25%), linear-gradient(-45deg, #e67e22 25%, transparent 25%);
+  background-size: 30px 30px;
 }
